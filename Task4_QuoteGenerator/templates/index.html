@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quote Generator</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Quote of the Moment</h1>
+        </header>
+
+        <section class="current-quote-section">
+            <div id="current-quote" class="quote-card">
+                <div class="loader">Click below to fetch a quote!</div>
+            </div>
+            <button id="fetch-btn">Fetch New Quote</button>
+        </section>
+
+        <section class="history-section">
+            <h2>History</h2>
+            <div id="history-list"></div>
+        </section>
+    </div>
+    <script src="/static/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Team Availability Tracker</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Team Availability</h1>
+            <p>Track who's online and available for work</p>
+        </header>
+
+        <div class="dashboard">
+            <div class="stats">
+                <div class="stat-card">
+                    <h3>Total Members</h3>
+                    <div id="total-count">0</div>
+                </div>
+                <div class="stat-card highlight">
+                    <h3>Available</h3>
+                    <div id="available-count">0</div>
+                </div>
+            </div>
+
+            <div class="team-list" id="team-list">
+                <!-- Members will be rendered here -->
+            </div>
+        </div>
+    </div>
+    <script src="/static/script.js"></script>
+</body>
+</html>

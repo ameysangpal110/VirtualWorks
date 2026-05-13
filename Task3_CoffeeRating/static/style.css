@@ -1,0 +1,90 @@
+:root {
+    --primary: #d97706;
+    --primary-hover: #b45309;
+    --bg-color: #fffbeb;
+    --surface: #ffffff;
+    --text-color: #451a03;
+    --text-muted: #78350f;
+    --border: #fcd34d;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    margin: 0;
+    padding: 2rem;
+    display: flex;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+.container {
+    width: 100%;
+    max-width: 600px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+h1 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+    color: #92400e;
+}
+
+header p { color: var(--text-muted); font-size: 1.1rem; }
+
+.coffee-item {
+    background: var(--surface);
+    padding: 1.5rem;
+    border-radius: 1rem;
+    border: 2px solid var(--border);
+    margin-bottom: 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.05);
+    transition: transform 0.2s;
+}
+
+.coffee-item:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1);
+}
+
+.coffee-info {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.coffee-name {
+    font-size: 1.25rem;
+    font-weight: 600;
+}
+
+.coffee-votes {
+    background: #fef3c7;
+    color: #92400e;
+    padding: 0.25rem 0.75rem;
+    border-radius: 9999px;
+    font-weight: 700;
+    font-size: 0.9rem;
+}
+
+.vote-btn {
+    background: var(--primary);
+    color: white;
+    border: none;
+    padding: 0.75rem 1.25rem;
+    border-radius: 0.5rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s, transform 0.1s;
+}
+
+.vote-btn:hover { background: var(--primary-hover); }
+.vote-btn:active { transform: scale(0.95); }
